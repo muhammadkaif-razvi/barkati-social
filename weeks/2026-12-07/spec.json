@@ -1,0 +1,126 @@
+{
+ "items": [
+  {
+   "file": "post-mon",
+   "format": "post",
+   "layout": "list",
+   "marker": "check",
+   "tag": "Website tip",
+   "title": "Can a new customer *find your shop* without calling?",
+   "items": [
+    {
+     "t": "Write the full address",
+     "d": "Shop no., street, area, city and PIN."
+    },
+    {
+     "t": "Add one landmark",
+     "d": "“Near the bus stand” helps first-timers."
+    },
+    {
+     "t": "Put a map pin that opens",
+     "d": "One tap starts directions on the phone."
+    },
+    {
+     "t": "Mention parking or the nearest stop",
+     "d": "Fewer “where exactly?” calls for you."
+    }
+   ],
+   "note": "Save this for your contact page."
+  },
+  {
+   "file": "post-wed",
+   "format": "post",
+   "layout": "list",
+   "marker": "number",
+   "tag": "Common question",
+   "title": "“Our Instagram page *is enough.*”",
+   "items": [
+    {
+     "t": "Instagram is great for showing work",
+     "d": "Keep posting. It builds trust."
+    },
+    {
+     "t": "But details get lost in old posts",
+     "d": "A website keeps rates, timings and location in one place."
+    },
+    {
+     "t": "Try one check today",
+     "d": "Ask a friend to find your timings on your page."
+    }
+   ],
+   "note": "Instagram aur website, dono saath chalte hain."
+  },
+  {
+   "file": "post-fri",
+   "format": "post",
+   "layout": "hero",
+   "visual": "browser",
+   "mock": "Good food for the whole family",
+   "tag": "Sample design",
+   "title": "A homepage for a *family restaurant*",
+   "sub": "Menu with rates, timings, map and a WhatsApp button on the first screen."
+  },
+  {
+   "file": "story-mon",
+   "format": "story",
+   "layout": "hero",
+   "tag": "Quick poll",
+   "title": "Do you send *work photos* one by one on WhatsApp?",
+   "sub": "Yes, daily · Sometimes",
+   "sticker": "poll sticker here"
+  },
+  {
+   "file": "story-tue",
+   "format": "story",
+   "layout": "versus",
+   "tag": "Myth vs fact",
+   "title": "Customers only need your *phone number?*",
+   "items": [
+    {
+     "label": "Myth",
+     "points": [
+      "A number is enough",
+      "They will call and ask"
+     ]
+    },
+    {
+     "label": "Fact",
+     "points": [
+      "Many check photos first",
+      "They look for rates and location",
+      "Then they call or WhatsApp"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "story-wed",
+   "format": "story",
+   "layout": "list",
+   "marker": "arrow",
+   "tag": "Quick tip",
+   "title": "Show your *timings* the clear way",
+   "items": [
+    {
+     "t": "Daily hours, in one line"
+    },
+    {
+     "t": "Your weekly off day"
+    },
+    {
+     "t": "Holiday changes, updated in time"
+    }
+   ]
+  },
+  {
+   "file": "story-thu",
+   "format": "story",
+   "layout": "hero",
+   "visual": "browser",
+   "mock": "Your services, rates and contact",
+   "tag": "Free homepage demo, before payment",
+   "title": "See *your website* first.",
+   "cta": "WhatsApp us: DEMO →"
+  }
+ ]
+}
